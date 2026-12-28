@@ -1,16 +1,62 @@
-## Hi there 👋
+# Phùng Văn Vũ · FrogVu
 
-<!--
-**ForexfactoryVietnam/ForexfactoryVietnam** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Trading tools • AI & Web Engineering • Bitcoin Security Research • Creative Technology**
 
-Here are some ideas to get you started:
+I build practical software and educational resources for Vietnamese traders, developers and creators. FrogVu combines transparent research, accessible tools and clear documentation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Tôi xây dựng hệ sinh thái công cụ giao dịch vàng XAUUSD, chỉ báo MetaTrader 4/5, ứng dụng web AI và nội dung giáo dục bằng tiếng Việt.
+
+[Website FrogVu](https://frogvu.com/) · [Trading community](https://t.me/Forexfactoryvietnam) · [X](https://x.com/Frogvux) · [YouTube](https://www.youtube.com/@Frogvu)
+
+## Start here · Trading tools (MT4 / MT5)
+
+| Project | What it does | Download / documentation |
+| --- | --- | --- |
+| FrogVu XAUUSD 3-screen Chart Pack | M1 Fast Context, M15 Camarilla, M15 Murrey; seven indicators with templates | [Latest chart pack RC](https://github.com/ForexfactoryVietnam/FrogVu/releases/tag/chart-pack-v1.0.0-rc.1) · [Vietnamese guide](https://frogvu.com/bo-3-bieu-do-xauusd-mt4-mt5/) |
+| Market Map | MT4/MT5 market structure and price-level visualization research | [Market Map RC](https://github.com/ForexfactoryVietnam/FrogVu/releases/tag/market-map-v1.0.0-rc.1) |
+| Confluence EA | Educational paper-trading research; not a proven live trading system | [EA RC](https://github.com/ForexfactoryVietnam/FrogVu/releases/tag/confluence-ea-v1.0.0-rc.1) · [Guide](https://frogvu.com/bot-giao-dich/) |
+| MT4 library | Indicators, chart templates and installation instructions | [Repository](https://github.com/ForexfactoryVietnam/FrogVu) · [Thư viện MT4](https://frogvu.com/thu-vien-mt4/) |
+| XAUUSD bot research | Python repository for gold-market work | [frogvu-xau-bot](https://github.com/ForexfactoryVietnam/frogvu-xau-bot) |
+| Trading robot archive | Earlier trading projects; review before use | [Robot-TradingFx](https://github.com/ForexfactoryVietnam/Robot-TradingFx) |
+
+The chart pack is a **release candidate**: MT4/MT5 compilation was checked; the three-panel layout was tested on MT5 demo, not MT4 runtime. Use demo accounts to evaluate any trading automation. No guaranteed performance, no financial advice.
+
+## Software, AI and security projects
+
+| Repository | Focus |
+| --- | --- |
+| [bitcoin-emergency-pqc-sha256](https://github.com/ForexfactoryVietnam/bitcoin-emergency-pqc-sha256) | Independent draft research on SHA-256 WOTS+ and post-quantum Bitcoin security; not an accepted Bitcoin proposal or production protocol. |
+| [FrogNPCLive](https://github.com/ForexfactoryVietnam/FrogNPCLive) | Interactive vertical livestream overlay using Node.js, WebSocket and audience events. |
+| [vibe-code-app](https://github.com/ForexfactoryVietnam/vibe-code-app) | TypeScript AI-assisted development project. |
+| [bot-project](https://github.com/ForexfactoryVietnam/bot-project) | Earlier bot project repository. |
+
+## Public web projects and educational resources
+
+- [GOLD Radar](https://frogvu.com/gold/) — XAUUSD research and market context.
+- [Trading dashboard](https://frogvu.com/tram-bieu-do/) — chart resources.
+- [Position size calculator](https://frogvu.com/tinh-lot-size/) — risk and position-sizing education.
+- [Classic pivot calculator](https://frogvu.com/tinh-pivot-point/) — formula-based support/resistance levels.
+- [Digger1 & Aussi trading methodology](https://frogvu.com/phuong-phap-giao-dich-vang-digger-aussi/) — source-based Vietnamese educational reading.
+- [AI tools](https://frogvu.com/cong-cu-ai/) — practical web utilities.
+- [Web design & SEO services](https://frogvu.com/thiet-ke-web/) — FrogVu services.
+- [Chùa Ếch Online](https://frogvu.com/chua-ech/) — interactive web experience.
+- [Frog After Dark](https://www.youtube.com/@Frogvu) — short science and space videos.
+- [Community forum](https://frogvu.com/forums/) — discussion and resources.
+
+## Community forks · upstream projects
+
+These are forks of other maintainers' work, not original FrogVu products. Their licenses and upstream authors remain respected.
+
+- [gstack](https://github.com/ForexfactoryVietnam/gstack) — upstream [garrytan/gstack](https://github.com/garrytan/gstack)
+- [hyperframes](https://github.com/ForexfactoryVietnam/hyperframes) — upstream [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)
+- [impeccable](https://github.com/ForexfactoryVietnam/impeccable) — upstream [pbakaus/impeccable](https://github.com/pbakaus/impeccable)
+- [bitcoin](https://github.com/ForexfactoryVietnam/bitcoin) — upstream [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin)
+- [caveman](https://github.com/ForexfactoryVietnam/caveman) — upstream [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman)
+- [awesome-bitcoin](https://github.com/ForexfactoryVietnam/awesome-bitcoin) — upstream [igorbarinov/awesome-bitcoin](https://github.com/igorbarinov/awesome-bitcoin)
+- [Oanda_Gold](https://github.com/ForexfactoryVietnam/Oanda_Gold) — upstream [Turnipnator/Oanda_Gold](https://github.com/Turnipnator/Oanda_Gold)
+
+## Collaborate
+
+For project issues, please use the relevant repository's issue tracker and include reproduction steps, platform/version and expected behavior. Check each repository's license before redistribution. Never post account credentials, API keys or private trading data in an issue.
+
+**Contact:** [frogvu.com](https://frogvu.com/) · [Facebook](https://www.facebook.com/JRFrogVu) · [Telegram](https://t.me/Forexfactoryvietnam)
