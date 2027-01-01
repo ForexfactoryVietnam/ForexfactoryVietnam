@@ -65,3 +65,9 @@ These are forks of other maintainers' work, not original FrogVu products. Their 
 For project issues, please use the relevant repository's issue tracker and include reproduction steps, platform/version and expected behavior. Check each repository's license before redistribution. Never post account credentials, API keys or private trading data in an issue.
 
 **Contact:** [frogvu.com](https://frogvu.com/) · [Facebook](https://www.facebook.com/JRFrogVu) · [Telegram](https://t.me/Forexfactoryvietnam)
+
+
+## Creative projects · FrogVu Genesis
+
+- [FrogVu Genesis Meme Rush — 2D RPG development case study](https://nft.frogvu.com/game-2d.html) — ten connected regions, original meme characters, skill and companion design; development playtest, not a public game release.
+- [FrogVu Genesis Collection](https://nft.frogvu.com/) — 74 original meme and game-art designs; showcased, not minted or offered for sale.
